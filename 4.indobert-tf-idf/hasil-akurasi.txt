@@ -1,0 +1,41 @@
+=== HASIL KLASIFIKASI INDOBERT ===
+Akurasi: 0.9409
+Precision: 0.9530
+Recall: 0.9646
+F1-Score: 0.9588
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     Negatif       0.91      0.88      0.90       297
+     Positif       0.95      0.96      0.96       735
+
+    accuracy                           0.94      1032
+   macro avg       0.93      0.92      0.93      1032
+weighted avg       0.94      0.94      0.94      1032
+
+
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[transformers] `logging_dir` is deprecated and will be removed in v5.2. Please set `TENSORBOARD_LOGGING_DIR` instead.
+model.safetensors: 100%
+ 498M/498M [00:05<00:00, 124MB/s]
+ [2580/2580 16:54, Epoch 5/5]
+Epoch	Training Loss	Validation Loss	Accuracy	F1	Precision	Recall
+1	0.214207	0.148777	0.943744	0.942941	0.943641	0.943744
+2	0.139316	0.141252	0.946654	0.947406	0.950095	0.946654
+3	0.094836	0.158131	0.953443	0.953714	0.954287	0.953443
+4	0.023183	0.199413	0.967022	0.967088	0.967188	0.967022
+5	0.000420	0.233904	0.955383	0.955198	0.955153	0.955383
+Writing model shards: 100%
+ 1/1 [00:07<00:00,  7.18s/it]
+Writing model shards: 100%
+ 1/1 [00:11<00:00, 11.74s/it]
+Writing model shards: 100%
+ 1/1 [00:06<00:00,  6.42s/it]
+Writing model shards: 100%
+ 1/1 [00:10<00:00, 10.58s/it]
+Writing model shards: 100%
+ 1/1 [00:12<00:00, 12.06s/it]
+TrainOutput(global_step=2580, training_loss=0.10340945242882468, metrics={'train_runtime': 1016.1398, 'train_samples_per_second': 40.6, 'train_steps_per_second': 2.539, 'total_flos': 2713661647219200.0, 'train_loss': 0.10340945242882468, 'epoch': 5.0})
